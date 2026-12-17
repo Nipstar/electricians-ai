@@ -26,7 +26,7 @@
 - 24/7 cover including evenings, weekends, bank holidays and overnight
 - Emergency-callout triage: sparking, burning smells, power outage, exposed wiring flagged urgent and text/call escalation
 - Books jobs into Google Calendar, Outlook, Calendly, Jobber, ServiceM8, Tradify and most UK booking + job-management tools
-- Live demo: +44 7782 214455 (Bolt Electrical — NICEIC-approved Hampshire electrician running the same AI stack)
+- Live demo: +44 7782 214455 (Bolt Electrical, a demo site for a made-up electrician)
 - Built on Retell AI by Certified Partner Antek Automation
 - No long-term contracts
 
