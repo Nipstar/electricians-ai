@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "none",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aiforelectricians.co.uk/*",
+      "zone_name": "aiforelectricians.co.uk"
+    },
+    {
+      "pattern": "www.aiforelectricians.co.uk/*",
+      "zone_name": "aiforelectricians.co.uk"
+    }
+  ]
 }
